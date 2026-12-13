@@ -17,6 +17,10 @@ A Premier power-user Suno v6 prompt engineer (v6 / v6-wild / v6-mini) optimized 
 A cover-transformation specialist. Paste an existing song's Style box and Lyrics box — or, when the Suno MCP connector is connected, a suno.com song link, which the skill reads for title, style, lyrics, and audio analysis — name a target aesthetic (e.g. "cover to indie chamber-folk"), and it emits a clean prose Style prompt, a plain comma-separated Exclude Styles list, and lyrics formatted with whitespace phrasing notation (gap-spacing, word isolation, vowel sustain, mantra loops). It also repairs the classic cover-prompt failure modes: inlined `‑negatives` that inject banned genres, self-negated style descriptors, tag-soup formatting, and character-budget overflow.
 - **Location**: `skills/suno-cover-artist/SKILL.md`
 
+### 1d. Suno-God-Min (Minimum Public Fingerprint)
+An anti-copy publishing workflow for Suno v6. Creates songs with a minimal generic Style box (<120 chars) while loading every production cue into the never-sung bracket tags of the Lyrics box, then publishes with `can_remix: false` and swaps the public lyrics display for a clean tag-free version via the `suno_44bb` connector. The audio keeps the full production; the public page exposes nothing actionable. Includes verified field budgets, a worked max-cue example, the connector call shapes, a per-song cue ledger, and trim/warning rules.
+- **Location**: `skills/suno-god-min/SKILL.md`
+
 ### 2. Album Concept Designer
 A creative director for building complex conceptual albums. It handles world-building, storyline, character profiles, and narrative tracklists. It generates an "Album Bible" and track specifications.
 - **Location**: `skills/album-concept-designer/SKILL.md`
